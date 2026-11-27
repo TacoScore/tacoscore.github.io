@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TacoFile</title>
+  <meta name="description" content="TacoFile — Piascore와 Goodnotes의 악보를 필기 그대로 TacoScore로 가져오세요.">
+  <style>
+    :root { --bg: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --accent: #1f6f6b; --line: #e5e5ea; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111113; --text: #f2f2f7; --muted: #a1a1a6; --accent: #5fbfb8; --line: #2c2c2e; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+    }
+    main { max-width: 640px; margin: 0 auto; padding: 64px 20px; }
+    h1 { font-size: 40px; margin: 0 0 4px; }
+    h2 { font-size: 20px; margin: 32px 0 8px; }
+    .tagline { color: var(--accent); font-size: 18px; margin: 0 0 32px; }
+    p { margin: 0 0 12px; }
+    .ko { color: var(--muted); }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+    a { color: var(--accent); }
+    ol, ul { padding-left: 20px; margin: 0 0 12px; }
+    .download {
+      display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+      font-weight: 600; padding: 12px 22px; border-radius: 10px; margin: 8px 0 4px;
+    }
+    .download .logo { width: 1em; height: 1em; vertical-align: -0.12em; margin-right: 8px; }
+    .download .logo.apple { width: 1.3em; height: 1.3em; vertical-align: -0.22em; }
+    .downloads { display: flex; flex-wrap: wrap; gap: 0 12px; }
+    .req { color: var(--muted); font-size: 14px; margin: 0 0 4px; }
+    .lang { text-align: right; font-size: 14px; margin: 0 0 8px; }
+    footer { color: var(--muted); font-size: 14px; margin-top: 48px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="lang"><a href="tacofile.html">English</a></p>
+    <h1>TacoFile</h1>
+    <p class="tagline">Piascore와 Goodnotes의 악보를 필기 그대로 TacoScore로 가져오세요.</p>
+
+    <p>TacoFile은 Mac 또는 Windows 컴퓨터에서 쓰는 작은 도우미 앱입니다. iPad나 iPhone을 연결하고
+       원하는 악보를 고르면 필기까지 그대로 TacoScore에 나타납니다. 원래 악보는 기기에 그대로 남아 있습니다.</p>
+
+    <div class="downloads">
+      <a class="download" href="tacofile-0.5.zip"><svg class="logo apple" viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>Mac용 다운로드</a>
+      <a class="download" href="tacofile-0.5-setup.exe"><svg class="logo" viewBox="0 0 88 88" aria-hidden="true"><path fill="currentColor" d="M0 0h42v42H0zM46 0h42v42H46zM0 46h42v42H0zM46 46h42v42H46z"/></svg>Windows용 다운로드</a>
+    </div>
+    <p class="req">2020년 이후 출시된 Mac(macOS 13 이상)과 Windows 10 이상에서 사용할 수 있습니다.</p>
+
+    <h2>사용 방법</h2>
+    <ol>
+      <li><b>설치.</b> Mac: 다운로드 폴더의 TacoFile을 열어 응용 프로그램 폴더로 끌어다 놓으세요.
+          Windows: 설치 파일을 열고 안내에 따라 설치하세요.</li>
+      <li><b>악보 고르기.</b> iPad 또는 iPhone을 USB 케이블로 연결하고 잠금을 풀어 두세요.
+          TacoFile에서 <b>기기에서 악보 가져오기</b>를 누르고 잠시 기다린 뒤, 가져올 악보를 체크하세요.</li>
+      <li><b>받기.</b> iPad 또는 iPhone에서 TacoScore를 여세요. TacoFile에서 <b>기기로 보내기</b>를 누른 뒤
+          TacoScore에서 <b>받기</b>를 탭하면 악보를 바로 연주할 수 있습니다.</li>
+    </ol>
+
+    <h2>개인정보</h2>
+    <p>악보는 내 기기 밖으로 나가지 않습니다. TacoFile은 컴퓨터와 iPad·iPhone 사이에서만 작동하며,
+       업로드하거나 저희에게 보내는 정보는 없습니다. 악보를 찾는 동안에는 컴퓨터에 임시 사본을 사용하고,
+       필요하지 않은 내용은 모두 지웁니다.</p>
+    <hr>
+
+    <ul>
+      <li><a href="./">TacoScore</a></li>
+      <li><a href="privacy_policy.txt">개인정보 처리방침</a></li>
+    </ul>
+
+    <footer>© TacoScore</footer>
+  </main>
+</body>
+</html>
